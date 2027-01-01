@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" alt="Gaggiuino Local Profiler" width="660"/>
+  <img src="logo.svg" alt="Golden Layer Project" width="660"/>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  All GLP (Gaggiuino Local Profiler) components for Home Assistant — one place to find and install everything.
+  All GLP (Golden Layer Project, formerly Gaggiuino Local Profiler) components for Home Assistant — one place to find and install everything.
 </p>
 
 ---
@@ -109,7 +109,7 @@ Click the button under **① GLP App** above, or manually add this repository to
 https://github.com/mxkissnr/gaggiuino-local-profiler
 ```
 
-Settings → Apps → App Store → ⋮ → Repositories → paste URL → search for **Gaggiuino Local Profiler** → Install.
+Settings → Apps → App Store → ⋮ → Repositories → paste URL → search for **Golden Layer Project** → Install.
 
 Configure:
 ```yaml
@@ -121,7 +121,7 @@ switch_entity: "switch.espresso_plug"   # optional smart plug entity
 ### Step 2 — Install the GLP Integration via HACS
 
 Click the button under **② GLP HA Integration** above. After installation go to  
-**Settings → Devices & Services → Add Integration** → search **Gaggiuino Local Profiler**.
+**Settings → Devices & Services → Add Integration** → search **Golden Layer Project**.
 
 ### Step 3 — Add the Lovelace cards
 
